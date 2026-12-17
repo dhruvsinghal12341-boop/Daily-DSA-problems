@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T10:10:41.961Z",
+  "updatedAt": "2026-12-17T10:10:51.702Z",
   "problems": [
     {
       "frontendId": "26",
@@ -63,7 +63,7 @@
           "filename": "0283-move-zeroes.cpp",
           "path": "Leetcode/0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "a55b0decc18fb553985fb7c22bf36bde28186e5b",
-          "lastSyncedAt": "2026-12-17T10:07:56.885Z"
+          "lastSyncedAt": "2026-12-17T10:10:51.702Z"
         }
       ]
     },
