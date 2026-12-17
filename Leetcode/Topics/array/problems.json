@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:05:12.116Z",
+  "updatedAt": "2026-12-17T10:05:23.305Z",
   "problems": [
     {
       "frontendId": "1",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.cpp",
           "sha": "13aaa65b0e167bdab2618e6f9f3a38d7b06aa656",
           "lastSyncedAt": "2026-12-17T10:04:27.079Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "problemName": "0485-max-consecutive-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones/",
+      "folderPath": "Leetcode/0485-max-consecutive-ones/",
+      "readmePath": "Leetcode/0485-max-consecutive-ones/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0485-max-consecutive-ones.cpp",
+          "path": "Leetcode/0485-max-consecutive-ones/0485-max-consecutive-ones.cpp",
+          "sha": "d1ee527e394aec9073129e701694684b6af4a252",
+          "lastSyncedAt": "2026-12-17T10:05:23.305Z"
         }
       ]
     },
