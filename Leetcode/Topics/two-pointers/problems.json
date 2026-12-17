@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-17T10:08:04.548Z",
+  "updatedAt": "2026-12-17T10:08:12.968Z",
   "problems": [
     {
       "frontendId": "26",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.cpp",
           "sha": "ca6fd843c22634477db7d95d9660b3c55f1837b4",
           "lastSyncedAt": "2026-12-17T10:08:04.548Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "Leetcode/0088-merge-sorted-array/",
+      "readmePath": "Leetcode/0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0088-merge-sorted-array.cpp",
+          "path": "Leetcode/0088-merge-sorted-array/0088-merge-sorted-array.cpp",
+          "sha": "773ad065eb9a11871fca467eb1da7cffee920352",
+          "lastSyncedAt": "2026-12-17T10:08:12.968Z"
         }
       ]
     },
