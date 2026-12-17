@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:01:46.444Z",
+  "updatedAt": "2026-12-17T10:03:55.632Z",
   "problems": [
     {
       "frontendId": "1",
@@ -23,7 +23,7 @@
           "filename": "0001-two-sum.cpp",
           "path": "Leetcode/0001-two-sum/0001-two-sum.cpp",
           "sha": "866872c02e9a5f3b7b4bf6063a8b3644ad925bb0",
-          "lastSyncedAt": "2026-12-17T10:01:26.853Z"
+          "lastSyncedAt": "2026-12-17T10:03:55.632Z"
         }
       ]
     },
