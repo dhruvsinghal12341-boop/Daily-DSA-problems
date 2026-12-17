@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T10:04:00.499Z",
+  "updatedAt": "2026-12-17T10:04:06.722Z",
   "problems": [
+    {
+      "frontendId": "59",
+      "title": "Spiral Matrix II",
+      "slug": "spiral-matrix-ii",
+      "problemName": "0059-spiral-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/spiral-matrix-ii/",
+      "folderPath": "Leetcode/0059-spiral-matrix-ii/",
+      "readmePath": "Leetcode/0059-spiral-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0059-spiral-matrix-ii.cpp",
+          "path": "Leetcode/0059-spiral-matrix-ii/0059-spiral-matrix-ii.cpp",
+          "sha": "b57a176c4634c15620a58f040ffa540c4a973bec",
+          "lastSyncedAt": "2026-12-17T10:04:06.722Z"
+        }
+      ]
+    },
     {
       "frontendId": "73",
       "title": "Set Matrix Zeroes",
