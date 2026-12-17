@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:11:47.609Z",
+  "updatedAt": "2026-12-17T10:11:55.290Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0026-remove-duplicates-from-sorted-array/0026-remove-duplicates-from-sorted-array.cpp",
           "sha": "ca6fd843c22634477db7d95d9660b3c55f1837b4",
           "lastSyncedAt": "2026-12-17T10:10:56.408Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "31",
+      "title": "Next Permutation",
+      "slug": "next-permutation",
+      "problemName": "0031-next-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-permutation/",
+      "folderPath": "Leetcode/0031-next-permutation/",
+      "readmePath": "Leetcode/0031-next-permutation/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0031-next-permutation.c",
+          "path": "Leetcode/0031-next-permutation/0031-next-permutation.c",
+          "sha": "f68e80182551739db8929a3a4e98c84c15d02cc3",
+          "lastSyncedAt": "2026-12-17T10:11:55.290Z"
         }
       ]
     },
