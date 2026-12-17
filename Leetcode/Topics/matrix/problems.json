@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-17T10:04:27.079Z",
+  "updatedAt": "2026-12-17T10:04:52.456Z",
   "problems": [
     {
       "frontendId": "54",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.cpp",
           "sha": "13aaa65b0e167bdab2618e6f9f3a38d7b06aa656",
           "lastSyncedAt": "2026-12-17T10:04:27.079Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "867",
+      "title": "Transpose Matrix",
+      "slug": "transpose-matrix",
+      "problemName": "0867-transpose-matrix",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/transpose-matrix/",
+      "folderPath": "Leetcode/0867-transpose-matrix/",
+      "readmePath": "Leetcode/0867-transpose-matrix/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0867-transpose-matrix.cpp",
+          "path": "Leetcode/0867-transpose-matrix/0867-transpose-matrix.cpp",
+          "sha": "89119b793d843093de9204acb9017b0bb955322a",
+          "lastSyncedAt": "2026-12-17T10:04:52.456Z"
         }
       ]
     }
