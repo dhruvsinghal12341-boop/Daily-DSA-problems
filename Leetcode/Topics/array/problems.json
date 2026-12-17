@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:11:01.212Z",
+  "updatedAt": "2026-12-17T10:11:11.212Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0059-spiral-matrix-ii/0059-spiral-matrix-ii.cpp",
           "sha": "b57a176c4634c15620a58f040ffa540c4a973bec",
           "lastSyncedAt": "2026-12-17T10:10:00.412Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "66",
+      "title": "Plus One",
+      "slug": "plus-one",
+      "problemName": "0066-plus-one",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/plus-one/",
+      "folderPath": "Leetcode/0066-plus-one/",
+      "readmePath": "Leetcode/0066-plus-one/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0066-plus-one.cpp",
+          "path": "Leetcode/0066-plus-one/0066-plus-one.cpp",
+          "sha": "6837c261cee63b472330e9760bc8e1cb5d4729bd",
+          "lastSyncedAt": "2026-12-17T10:11:11.212Z"
         }
       ]
     },
