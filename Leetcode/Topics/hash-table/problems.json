@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-17T10:01:26.853Z",
+  "updatedAt": "2026-12-17T10:01:34.510Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0001-two-sum/0001-two-sum.cpp",
           "sha": "866872c02e9a5f3b7b4bf6063a8b3644ad925bb0",
           "lastSyncedAt": "2026-12-17T10:01:26.853Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "73",
+      "title": "Set Matrix Zeroes",
+      "slug": "set-matrix-zeroes",
+      "problemName": "0073-set-matrix-zeroes",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/set-matrix-zeroes/",
+      "folderPath": "Leetcode/0073-set-matrix-zeroes/",
+      "readmePath": "Leetcode/0073-set-matrix-zeroes/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0073-set-matrix-zeroes.cpp",
+          "path": "Leetcode/0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp",
+          "sha": "bb25d6afd95d9cd28292be0fa9104640f3a21da3",
+          "lastSyncedAt": "2026-12-17T10:01:34.510Z"
         }
       ]
     }
