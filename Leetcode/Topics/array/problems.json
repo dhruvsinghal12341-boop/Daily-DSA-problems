@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:05:01.357Z",
+  "updatedAt": "2026-12-17T10:05:12.116Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "Leetcode/0867-transpose-matrix/0867-transpose-matrix.cpp",
           "sha": "89119b793d843093de9204acb9017b0bb955322a",
           "lastSyncedAt": "2026-12-17T10:04:52.456Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "Leetcode/2149-rearrange-array-elements-by-sign/",
+      "readmePath": "Leetcode/2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2149-rearrange-array-elements-by-sign.cpp",
+          "path": "Leetcode/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.cpp",
+          "sha": "ee9e2adc9f5977becc012635bf87c31a85d7eafa",
+          "lastSyncedAt": "2026-12-17T10:05:12.116Z"
         }
       ]
     }
