@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "memoization",
+    "name": "Memoization",
+    "tagId": "33"
+  },
+  "updatedAt": "2026-12-17T10:12:32.349Z",
+  "problems": [
+    {
+      "frontendId": "70",
+      "title": "Climbing Stairs",
+      "slug": "climbing-stairs",
+      "problemName": "0070-climbing-stairs",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/climbing-stairs/",
+      "folderPath": "Leetcode/0070-climbing-stairs/",
+      "readmePath": "Leetcode/0070-climbing-stairs/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0070-climbing-stairs.c",
+          "path": "Leetcode/0070-climbing-stairs/0070-climbing-stairs.c",
+          "sha": "362ee53e50ae0da54e3320145ae53767aa0cf24f",
+          "lastSyncedAt": "2026-12-17T10:12:32.349Z"
+        }
+      ]
+    }
+  ]
+}
