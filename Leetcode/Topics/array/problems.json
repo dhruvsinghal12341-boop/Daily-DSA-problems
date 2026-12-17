@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T10:03:55.632Z",
+  "updatedAt": "2026-12-17T10:04:00.499Z",
   "problems": [
     {
       "frontendId": "1",
@@ -63,7 +63,7 @@
           "filename": "0073-set-matrix-zeroes.cpp",
           "path": "Leetcode/0073-set-matrix-zeroes/0073-set-matrix-zeroes.cpp",
           "sha": "bb25d6afd95d9cd28292be0fa9104640f3a21da3",
-          "lastSyncedAt": "2026-12-17T10:01:34.510Z"
+          "lastSyncedAt": "2026-12-17T10:04:00.499Z"
         }
       ]
     }
