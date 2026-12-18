@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-18T18:39:06.641Z",
+  "updatedAt": "2026-12-18T21:53:14.208Z",
   "problems": [
     {
       "frontendId": "4",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0004-median-of-two-sorted-arrays/0004-median-of-two-sorted-arrays.c",
           "sha": "0099d8b3e0d66eaf3388e578d3fce3631da76e21",
           "lastSyncedAt": "2026-12-18T18:39:06.641Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "Leetcode/0169-majority-element/",
+      "readmePath": "Leetcode/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "Leetcode/0169-majority-element/0169-majority-element.cpp",
+          "sha": "61de67d53007035aaf4d1225d11bbeea852ef157",
+          "lastSyncedAt": "2026-12-18T21:53:14.208Z"
         }
       ]
     },
