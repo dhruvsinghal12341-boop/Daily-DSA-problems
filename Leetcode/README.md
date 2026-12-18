@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 22 | 12 | 9 | 1 |
+| 24 | 13 | 10 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 4 days | 4 days | 8 |
+| 0 days | 5 days | 9 |
 
 | Date | Problems |
 | --- | ---: |
@@ -23,36 +23,38 @@ Contains topicwise list of solved problems.
 | 2026-12-15 | 1 |
 | 2026-12-16 | 4 |
 | 2026-12-17 | 2 |
+| 2026-12-18 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 20 | 91% |
-| Two Pointers | 7 | 32% |
-| Math | 6 | 27% |
-| Matrix | 6 | 27% |
-| Binary Search | 4 | 18% |
-| Simulation | 4 | 18% |
-| Hash Table | 3 | 14% |
-| Divide and Conquer | 2 | 9% |
-| Dynamic Programming | 2 | 9% |
-| Sorting | 2 | 9% |
+| Array | 22 | 92% |
+| Two Pointers | 7 | 29% |
+| Math | 6 | 25% |
+| Matrix | 6 | 25% |
+| Binary Search | 4 | 17% |
+| Hash Table | 4 | 17% |
+| Simulation | 4 | 17% |
+| Sorting | 3 | 13% |
+| Divide and Conquer | 2 | 8% |
+| Dynamic Programming | 2 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 20 |
+| [Array](Topics/array/) | 22 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
-| [Hash Table](Topics/hash-table/) | 3 |
+| [Hash Table](Topics/hash-table/) | 4 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
-| [Sorting](Topics/sorting/) | 2 |
+| [Sorting](Topics/sorting/) | 3 |
 | [Two Pointers](Topics/two-pointers/) | 7 |
 <!---LeetHub Summary End-->
