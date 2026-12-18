@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-18T18:39:06.641Z",
+  "updatedAt": "2026-12-18T21:53:14.208Z",
   "problems": [
     {
       "frontendId": "1",
@@ -264,6 +264,26 @@
           "path": "Leetcode/0118-pascals-triangle/0118-pascals-triangle.cpp",
           "sha": "bbcd071a548570bbf722e9332df456bc7002f544",
           "lastSyncedAt": "2026-12-18T18:37:45.733Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "Leetcode/0169-majority-element/",
+      "readmePath": "Leetcode/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0169-majority-element.cpp",
+          "path": "Leetcode/0169-majority-element/0169-majority-element.cpp",
+          "sha": "61de67d53007035aaf4d1225d11bbeea852ef157",
+          "lastSyncedAt": "2026-12-18T21:53:14.208Z"
         }
       ]
     },
