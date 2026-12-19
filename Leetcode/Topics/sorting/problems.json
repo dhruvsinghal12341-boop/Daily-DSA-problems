@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-19T11:59:25.604Z",
+  "updatedAt": "2026-12-19T18:45:01.931Z",
   "problems": [
     {
       "frontendId": "88",
@@ -84,6 +84,26 @@
           "path": "Leetcode/0268-missing-number/0268-missing-number.cpp",
           "sha": "a25456c85b34ef3bd114d0c86665949484730b5e",
           "lastSyncedAt": "2026-12-19T11:59:25.604Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "881",
+      "title": "Boats to Save People",
+      "slug": "boats-to-save-people",
+      "problemName": "0881-boats-to-save-people",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/",
+      "folderPath": "Leetcode/0881-boats-to-save-people/",
+      "readmePath": "Leetcode/0881-boats-to-save-people/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0881-boats-to-save-people.cpp",
+          "path": "Leetcode/0881-boats-to-save-people/0881-boats-to-save-people.cpp",
+          "sha": "fb3ef20c124bbffe2c9957a0311a1d1bc68a8dfb",
+          "lastSyncedAt": "2026-12-19T18:45:01.931Z"
         }
       ]
     }
