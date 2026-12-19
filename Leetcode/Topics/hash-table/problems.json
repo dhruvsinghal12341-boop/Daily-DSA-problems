@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-18T21:53:14.208Z",
+  "updatedAt": "2026-12-19T11:57:33.020Z",
   "problems": [
     {
       "frontendId": "1",
@@ -63,7 +63,7 @@
           "filename": "0169-majority-element.cpp",
           "path": "Leetcode/0169-majority-element/0169-majority-element.cpp",
           "sha": "61de67d53007035aaf4d1225d11bbeea852ef157",
-          "lastSyncedAt": "2026-12-18T21:53:14.208Z"
+          "lastSyncedAt": "2026-12-19T11:57:33.020Z"
         }
       ]
     },
