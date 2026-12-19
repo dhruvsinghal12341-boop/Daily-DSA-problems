@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T11:59:55.095Z",
+  "updatedAt": "2026-12-19T18:44:40.310Z",
   "problems": [
     {
       "frontendId": "26",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "a55b0decc18fb553985fb7c22bf36bde28186e5b",
           "lastSyncedAt": "2026-12-19T11:59:07.330Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "881",
+      "title": "Boats to Save People",
+      "slug": "boats-to-save-people",
+      "problemName": "0881-boats-to-save-people",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/",
+      "folderPath": "Leetcode/0881-boats-to-save-people/",
+      "readmePath": "Leetcode/0881-boats-to-save-people/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0881-boats-to-save-people.cpp",
+          "path": "Leetcode/0881-boats-to-save-people/0881-boats-to-save-people.cpp",
+          "sha": "fb3ef20c124bbffe2c9957a0311a1d1bc68a8dfb",
+          "lastSyncedAt": "2026-12-19T18:44:40.310Z"
         }
       ]
     },
