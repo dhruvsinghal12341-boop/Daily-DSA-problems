@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-19T11:59:25.604Z",
+  "updatedAt": "2026-12-19T11:59:39.061Z",
   "problems": [
     {
       "frontendId": "9",
@@ -103,7 +103,7 @@
           "filename": "0189-rotate-array.cpp",
           "path": "Leetcode/0189-rotate-array/0189-rotate-array.cpp",
           "sha": "e7ea92f86a142a4f191f0cf39f1aba52c1a9e395",
-          "lastSyncedAt": "2026-12-18T18:38:47.211Z"
+          "lastSyncedAt": "2026-12-19T11:59:39.061Z"
         }
       ]
     },
