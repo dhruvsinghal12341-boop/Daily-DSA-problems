@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T18:47:51.014Z",
+  "updatedAt": "2026-12-19T18:47:55.692Z",
   "problems": [
     {
       "frontendId": "26",
@@ -43,7 +43,7 @@
           "filename": "0027-remove-element.c",
           "path": "Leetcode/0027-remove-element/0027-remove-element.c",
           "sha": "30d8502eadc21fd09533ee1af059fb3fd82530c5",
-          "lastSyncedAt": "2026-12-19T11:59:55.095Z"
+          "lastSyncedAt": "2026-12-19T18:47:55.692Z"
         }
       ]
     },
