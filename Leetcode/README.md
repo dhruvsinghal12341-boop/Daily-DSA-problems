@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 25 | 14 | 10 | 1 |
+| 26 | 14 | 11 | 1 |
 
 ## Activity
 
@@ -24,20 +24,20 @@ Contains topicwise list of solved problems.
 | 2026-12-16 | 4 |
 | 2026-12-17 | 2 |
 | 2026-12-18 | 2 |
-| 2026-12-19 | 1 |
+| 2026-12-19 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 23 | 92% |
-| Two Pointers | 7 | 28% |
-| Math | 6 | 24% |
-| Matrix | 6 | 24% |
-| Hash Table | 5 | 20% |
-| Binary Search | 4 | 16% |
-| Simulation | 4 | 16% |
-| Sorting | 4 | 16% |
+| Array | 24 | 92% |
+| Two Pointers | 8 | 31% |
+| Math | 6 | 23% |
+| Matrix | 6 | 23% |
+| Binary Search | 5 | 19% |
+| Hash Table | 5 | 19% |
+| Simulation | 4 | 15% |
+| Sorting | 4 | 15% |
 | Divide and Conquer | 3 | 12% |
 | Dynamic Programming | 2 | 8% |
 
@@ -45,8 +45,8 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 23 |
-| [Binary Search](Topics/binary-search/) | 4 |
+| [Array](Topics/array/) | 24 |
+| [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Counting](Topics/counting/) | 1 |
@@ -59,5 +59,5 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sorting](Topics/sorting/) | 4 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 <!---LeetHub Summary End-->
