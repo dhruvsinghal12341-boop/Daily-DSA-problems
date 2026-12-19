@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T20:08:33.927Z",
+  "updatedAt": "2026-12-19T20:08:37.732Z",
   "problems": [
     {
       "frontendId": "11",
@@ -103,7 +103,7 @@
           "filename": "0088-merge-sorted-array.cpp",
           "path": "Leetcode/0088-merge-sorted-array/0088-merge-sorted-array.cpp",
           "sha": "773ad065eb9a11871fca467eb1da7cffee920352",
-          "lastSyncedAt": "2026-12-19T18:47:11.889Z"
+          "lastSyncedAt": "2026-12-19T20:08:37.732Z"
         }
       ]
     },
