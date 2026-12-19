@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "greedy",
+    "name": "Greedy",
+    "tagId": "17"
+  },
+  "updatedAt": "2026-12-19T18:45:01.931Z",
+  "problems": [
+    {
+      "frontendId": "881",
+      "title": "Boats to Save People",
+      "slug": "boats-to-save-people",
+      "problemName": "0881-boats-to-save-people",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/boats-to-save-people/",
+      "folderPath": "Leetcode/0881-boats-to-save-people/",
+      "readmePath": "Leetcode/0881-boats-to-save-people/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0881-boats-to-save-people.cpp",
+          "path": "Leetcode/0881-boats-to-save-people/0881-boats-to-save-people.cpp",
+          "sha": "fb3ef20c124bbffe2c9957a0311a1d1bc68a8dfb",
+          "lastSyncedAt": "2026-12-19T18:45:01.931Z"
+        }
+      ]
+    }
+  ]
+}
