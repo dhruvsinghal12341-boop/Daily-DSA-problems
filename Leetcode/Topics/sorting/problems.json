@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-19T20:08:48.491Z",
+  "updatedAt": "2026-12-19T22:04:55.529Z",
   "problems": [
     {
       "frontendId": "88",
@@ -64,6 +64,26 @@
           "path": "Leetcode/0217-contains-duplicate/0217-contains-duplicate.cpp",
           "sha": "5eace9060cac6038207d13ca5b0cb565fd349b6b",
           "lastSyncedAt": "2026-12-19T20:07:17.460Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "229",
+      "title": "Majority Element II",
+      "slug": "majority-element-ii",
+      "problemName": "0229-majority-element-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element-ii/",
+      "folderPath": "Leetcode/0229-majority-element-ii/",
+      "readmePath": "Leetcode/0229-majority-element-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0229-majority-element-ii.cpp",
+          "path": "Leetcode/0229-majority-element-ii/0229-majority-element-ii.cpp",
+          "sha": "162aa3b37b0674278ddc3576e8178ec57ce03cf7",
+          "lastSyncedAt": "2026-12-19T22:04:55.529Z"
         }
       ]
     },
