@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T18:47:40.021Z",
+  "updatedAt": "2026-12-19T18:47:51.014Z",
   "problems": [
     {
       "frontendId": "26",
@@ -63,7 +63,7 @@
           "filename": "0031-next-permutation.c",
           "path": "Leetcode/0031-next-permutation/0031-next-permutation.c",
           "sha": "f68e80182551739db8929a3a4e98c84c15d02cc3",
-          "lastSyncedAt": "2026-12-19T11:59:50.331Z"
+          "lastSyncedAt": "2026-12-19T18:47:51.014Z"
         }
       ]
     },
