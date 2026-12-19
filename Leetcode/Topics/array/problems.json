@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T18:45:01.931Z",
+  "updatedAt": "2026-12-19T18:45:20.311Z",
   "problems": [
     {
       "frontendId": "1",
@@ -504,6 +504,26 @@
           "path": "Leetcode/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.cpp",
           "sha": "ee9e2adc9f5977becc012635bf87c31a85d7eafa",
           "lastSyncedAt": "2026-12-19T11:58:57.901Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2956",
+      "title": "Find Common Elements Between Two Arrays",
+      "slug": "find-common-elements-between-two-arrays",
+      "problemName": "2956-find-common-elements-between-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-elements-between-two-arrays/",
+      "folderPath": "Leetcode/2956-find-common-elements-between-two-arrays/",
+      "readmePath": "Leetcode/2956-find-common-elements-between-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2956-find-common-elements-between-two-arrays.cpp",
+          "path": "Leetcode/2956-find-common-elements-between-two-arrays/2956-find-common-elements-between-two-arrays.cpp",
+          "sha": "edf15180c7add1c8338c4b54da7475144eff30d6",
+          "lastSyncedAt": "2026-12-19T18:45:20.311Z"
         }
       ]
     }
