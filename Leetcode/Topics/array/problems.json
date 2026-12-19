@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T18:46:24.403Z",
+  "updatedAt": "2026-12-19T18:46:32.476Z",
   "problems": [
     {
       "frontendId": "1",
@@ -263,7 +263,7 @@
           "filename": "0118-pascals-triangle.cpp",
           "path": "Leetcode/0118-pascals-triangle/0118-pascals-triangle.cpp",
           "sha": "bbcd071a548570bbf722e9332df456bc7002f544",
-          "lastSyncedAt": "2026-12-19T11:58:39.920Z"
+          "lastSyncedAt": "2026-12-19T18:46:32.476Z"
         }
       ]
     },
