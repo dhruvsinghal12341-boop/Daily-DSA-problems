@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-19T18:45:47.635Z",
+  "updatedAt": "2026-12-19T20:07:11.397Z",
   "problems": [
     {
       "frontendId": "238",
@@ -23,7 +23,7 @@
           "filename": "0238-product-of-array-except-self.cpp",
           "path": "Leetcode/0238-product-of-array-except-self/0238-product-of-array-except-self.cpp",
           "sha": "04ee7608d623f933e89b49ec70aba56ccfc5ffbd",
-          "lastSyncedAt": "2026-12-19T18:45:47.635Z"
+          "lastSyncedAt": "2026-12-19T20:07:11.397Z"
         }
       ]
     }
