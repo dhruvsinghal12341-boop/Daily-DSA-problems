@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-19T20:06:18.765Z",
+  "updatedAt": "2026-12-19T20:06:29.583Z",
   "problems": [
     {
       "frontendId": "11",
@@ -183,7 +183,7 @@
           "filename": "0881-boats-to-save-people.cpp",
           "path": "Leetcode/0881-boats-to-save-people/0881-boats-to-save-people.cpp",
           "sha": "fb3ef20c124bbffe2c9957a0311a1d1bc68a8dfb",
-          "lastSyncedAt": "2026-12-19T18:45:01.931Z"
+          "lastSyncedAt": "2026-12-19T20:06:29.583Z"
         }
       ]
     },
