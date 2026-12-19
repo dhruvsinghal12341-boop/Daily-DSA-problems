@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-19T11:58:45.412Z",
+  "updatedAt": "2026-12-19T11:58:57.901Z",
   "problems": [
     {
       "frontendId": "54",
@@ -83,7 +83,7 @@
           "filename": "2149-rearrange-array-elements-by-sign.cpp",
           "path": "Leetcode/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.cpp",
           "sha": "ee9e2adc9f5977becc012635bf87c31a85d7eafa",
-          "lastSyncedAt": "2026-12-18T18:38:05.150Z"
+          "lastSyncedAt": "2026-12-19T11:58:57.901Z"
         }
       ]
     }
