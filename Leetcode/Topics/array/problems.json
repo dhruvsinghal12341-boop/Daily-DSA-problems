@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-20T15:19:21.468Z",
+  "updatedAt": "2026-12-20T16:35:23.888Z",
   "problems": [
     {
       "frontendId": "1",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.c",
           "sha": "5f8d7559e2f3e67422184ed96b4b7c7e7c7d4cdf",
           "lastSyncedAt": "2026-12-19T20:09:08.352Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "34",
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "problemName": "0034-find-first-and-last-position-of-element-in-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+      "folderPath": "Leetcode/0034-find-first-and-last-position-of-element-in-sorted-array/",
+      "readmePath": "Leetcode/0034-find-first-and-last-position-of-element-in-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0034-find-first-and-last-position-of-element-in-sorted-array.cpp",
+          "path": "Leetcode/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.cpp",
+          "sha": "7d6252d2d27ea116a0a4831014887b639d3ea143",
+          "lastSyncedAt": "2026-12-20T16:35:23.888Z"
         }
       ]
     },
