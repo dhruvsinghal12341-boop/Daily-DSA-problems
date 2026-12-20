@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-20T17:20:37.141Z",
+  "updatedAt": "2026-12-20T18:42:26.719Z",
   "problems": [
     {
       "frontendId": "4",
@@ -164,6 +164,26 @@
           "path": "Leetcode/0704-binary-search/0704-binary-search.cpp",
           "sha": "c74d2ad1b9bb90008c211c47eda5f93e2c396b54",
           "lastSyncedAt": "2026-12-20T15:19:21.468Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2529",
+      "title": "Maximum Count of Positive Integer and Negative Integer",
+      "slug": "maximum-count-of-positive-integer-and-negative-integer",
+      "problemName": "2529-maximum-count-of-positive-integer-and-negative-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-count-of-positive-integer-and-negative-integer/",
+      "folderPath": "Leetcode/2529-maximum-count-of-positive-integer-and-negative-integer/",
+      "readmePath": "Leetcode/2529-maximum-count-of-positive-integer-and-negative-integer/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "2529-maximum-count-of-positive-integer-and-negative-integer.cpp",
+          "path": "Leetcode/2529-maximum-count-of-positive-integer-and-negative-integer/2529-maximum-count-of-positive-integer-and-negative-integer.cpp",
+          "sha": "8d96da0aa743b6f0662b3b6c71b2ae95e186f4be",
+          "lastSyncedAt": "2026-12-20T18:42:26.719Z"
         }
       ]
     }
