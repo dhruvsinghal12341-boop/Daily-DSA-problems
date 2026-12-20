@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-20T21:18:09.785Z",
+  "updatedAt": "2026-12-20T21:19:58.710Z",
   "problems": [
     {
       "frontendId": "4",
@@ -103,7 +103,7 @@
           "filename": "0069-sqrtx.cpp",
           "path": "Leetcode/0069-sqrtx/0069-sqrtx.cpp",
           "sha": "81d895e862b5db014e1227ba89715e2cb5bbd592",
-          "lastSyncedAt": "2026-12-20T21:18:09.785Z"
+          "lastSyncedAt": "2026-12-20T21:19:58.710Z"
         }
       ]
     },
