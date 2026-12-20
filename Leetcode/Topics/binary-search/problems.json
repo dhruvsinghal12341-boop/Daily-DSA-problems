@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-19T20:09:23.450Z",
+  "updatedAt": "2026-12-20T15:19:21.468Z",
   "problems": [
     {
       "frontendId": "4",
@@ -104,6 +104,26 @@
           "path": "Leetcode/0268-missing-number/0268-missing-number.cpp",
           "sha": "a25456c85b34ef3bd114d0c86665949484730b5e",
           "lastSyncedAt": "2026-12-19T20:08:48.491Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "Leetcode/0704-binary-search/",
+      "readmePath": "Leetcode/0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0704-binary-search.cpp",
+          "path": "Leetcode/0704-binary-search/0704-binary-search.cpp",
+          "sha": "c74d2ad1b9bb90008c211c47eda5f93e2c396b54",
+          "lastSyncedAt": "2026-12-20T15:19:21.468Z"
         }
       ]
     }
