@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T22:04:55.529Z",
+  "updatedAt": "2026-12-20T15:19:21.468Z",
   "problems": [
     {
       "frontendId": "1",
@@ -484,6 +484,26 @@
           "path": "Leetcode/0485-max-consecutive-ones/0485-max-consecutive-ones.cpp",
           "sha": "d1ee527e394aec9073129e701694684b6af4a252",
           "lastSyncedAt": "2026-12-19T20:08:26.726Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "Leetcode/0704-binary-search/",
+      "readmePath": "Leetcode/0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0704-binary-search.cpp",
+          "path": "Leetcode/0704-binary-search/0704-binary-search.cpp",
+          "sha": "c74d2ad1b9bb90008c211c47eda5f93e2c396b54",
+          "lastSyncedAt": "2026-12-20T15:19:21.468Z"
         }
       ]
     },
