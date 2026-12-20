@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 34 | 18 | 15 | 1 |
+| 35 | 19 | 15 | 1 |
 
 ## Activity
 
@@ -26,20 +26,20 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 2 |
 | 2026-12-19 | 3 |
 | 2026-12-20 | 6 |
-| 2026-12-21 | 1 |
+| 2026-12-21 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 32 | 94% |
+| Array | 32 | 91% |
 | Two Pointers | 10 | 29% |
 | Binary Search | 9 | 26% |
-| Hash Table | 7 | 21% |
-| Math | 6 | 18% |
-| Matrix | 6 | 18% |
-| Sorting | 6 | 18% |
-| Simulation | 4 | 12% |
+| Hash Table | 7 | 20% |
+| Math | 7 | 20% |
+| Matrix | 6 | 17% |
+| Sorting | 6 | 17% |
+| Simulation | 4 | 11% |
 | Counting | 3 | 9% |
 | Divide and Conquer | 3 | 9% |
 
@@ -54,9 +54,9 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
-| [Greedy](Topics/greedy/) | 2 |
+| [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 7 |
-| [Math](Topics/math/) | 6 |
+| [Math](Topics/math/) | 7 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
