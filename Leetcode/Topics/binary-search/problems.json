@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-21T08:36:02.980Z",
+  "updatedAt": "2026-12-21T09:55:25.713Z",
   "problems": [
     {
       "frontendId": "4",
@@ -164,6 +164,26 @@
           "path": "Leetcode/0268-missing-number/0268-missing-number.cpp",
           "sha": "a25456c85b34ef3bd114d0c86665949484730b5e",
           "lastSyncedAt": "2026-12-19T20:08:48.491Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "540",
+      "title": "Single Element in a Sorted Array",
+      "slug": "single-element-in-a-sorted-array",
+      "problemName": "0540-single-element-in-a-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+      "folderPath": "Leetcode/0540-single-element-in-a-sorted-array/",
+      "readmePath": "Leetcode/0540-single-element-in-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0540-single-element-in-a-sorted-array.cpp",
+          "path": "Leetcode/0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.cpp",
+          "sha": "c909ad87e9f915b5dc47e5b9748245c4cb2eef8a",
+          "lastSyncedAt": "2026-12-21T09:55:25.713Z"
         }
       ]
     },
