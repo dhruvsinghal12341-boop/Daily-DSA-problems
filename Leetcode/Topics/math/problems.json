@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-20T21:26:47.472Z",
+  "updatedAt": "2026-12-22T10:40:39.035Z",
   "problems": [
     {
       "frontendId": "9",
@@ -144,6 +144,26 @@
           "path": "Leetcode/0268-missing-number/0268-missing-number.cpp",
           "sha": "a25456c85b34ef3bd114d0c86665949484730b5e",
           "lastSyncedAt": "2026-12-19T20:08:48.491Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "441",
+      "title": "Arranging Coins",
+      "slug": "arranging-coins",
+      "problemName": "0441-arranging-coins",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/arranging-coins/",
+      "folderPath": "Leetcode/0441-arranging-coins/",
+      "readmePath": "Leetcode/0441-arranging-coins/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0441-arranging-coins.cpp",
+          "path": "Leetcode/0441-arranging-coins/0441-arranging-coins.cpp",
+          "sha": "987ff6b65df289000d483efbc8b523d122e29fdd",
+          "lastSyncedAt": "2026-12-22T10:40:39.035Z"
         }
       ]
     },
