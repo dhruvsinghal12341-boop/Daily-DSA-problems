@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 38 | 20 | 17 | 1 |
+| 39 | 21 | 17 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 8 days | 8 days | 12 |
+| 9 days | 9 days | 13 |
 
 | Date | Problems |
 | --- | ---: |
@@ -27,19 +27,20 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 3 |
 | 2026-12-20 | 6 |
 | 2026-12-21 | 5 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 89% |
-| Binary Search | 12 | 32% |
+| Array | 34 | 87% |
+| Binary Search | 13 | 33% |
 | Two Pointers | 10 | 26% |
-| Math | 8 | 21% |
+| Math | 9 | 23% |
 | Hash Table | 7 | 18% |
-| Matrix | 6 | 16% |
-| Sorting | 6 | 16% |
-| Simulation | 4 | 11% |
+| Matrix | 6 | 15% |
+| Sorting | 6 | 15% |
+| Simulation | 4 | 10% |
 | Counting | 3 | 8% |
 | Divide and Conquer | 3 | 8% |
 
@@ -48,7 +49,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 34 |
-| [Binary Search](Topics/binary-search/) | 12 |
+| [Binary Search](Topics/binary-search/) | 13 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Counting](Topics/counting/) | 3 |
@@ -56,7 +57,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 7 |
-| [Math](Topics/math/) | 8 |
+| [Math](Topics/math/) | 9 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
