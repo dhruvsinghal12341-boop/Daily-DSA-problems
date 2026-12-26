@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-22T20:17:09.311Z",
+  "updatedAt": "2026-12-26T11:07:05.312Z",
   "problems": [
     {
       "frontendId": "125",
@@ -24,6 +24,26 @@
           "path": "Leetcode/0125-valid-palindrome/0125-valid-palindrome.cpp",
           "sha": "a5e048b4400ebd13fa03187c56fc9827500b4aeb",
           "lastSyncedAt": "2026-12-22T20:17:09.311Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "Leetcode/0242-valid-anagram/",
+      "readmePath": "Leetcode/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0242-valid-anagram.cpp",
+          "path": "Leetcode/0242-valid-anagram/0242-valid-anagram.cpp",
+          "sha": "094003a6d5a98948ed4bd2dfd6e29d524055713d",
+          "lastSyncedAt": "2026-12-26T11:07:05.312Z"
         }
       ]
     }
