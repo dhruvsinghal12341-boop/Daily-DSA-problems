@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-26T11:07:05.312Z",
+  "updatedAt": "2026-12-28T20:47:17.998Z",
   "problems": [
     {
       "frontendId": "125",
@@ -44,6 +44,26 @@
           "path": "Leetcode/0242-valid-anagram/0242-valid-anagram.cpp",
           "sha": "094003a6d5a98948ed4bd2dfd6e29d524055713d",
           "lastSyncedAt": "2026-12-26T11:07:05.312Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "443",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "problemName": "0443-string-compression",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
+      "folderPath": "Leetcode/0443-string-compression/",
+      "readmePath": "Leetcode/0443-string-compression/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0443-string-compression.cpp",
+          "path": "Leetcode/0443-string-compression/0443-string-compression.cpp",
+          "sha": "becd183bca6207f485fd1bde65f8518023cb154a",
+          "lastSyncedAt": "2026-12-28T20:47:17.998Z"
         }
       ]
     }
