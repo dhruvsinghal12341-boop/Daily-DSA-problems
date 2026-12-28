@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 41 | 23 | 17 | 1 |
+| 42 | 23 | 18 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 15 |
+| 1 days | 10 days | 16 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-24 | 4 |
 | 2026-10-25 | 2 |
 | 2026-11-13 | 4 |
 | 2026-12-14 | 4 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-26 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 83% |
-| Binary Search | 13 | 32% |
-| Two Pointers | 11 | 27% |
-| Math | 9 | 22% |
-| Hash Table | 8 | 20% |
+| Array | 34 | 81% |
+| Binary Search | 13 | 31% |
+| Two Pointers | 12 | 29% |
+| Math | 9 | 21% |
+| Hash Table | 8 | 19% |
 | Sorting | 7 | 17% |
-| Matrix | 6 | 15% |
+| Matrix | 6 | 14% |
 | Simulation | 4 | 10% |
 | Counting | 3 | 7% |
 | Divide and Conquer | 3 | 7% |
@@ -65,8 +65,8 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sorting](Topics/sorting/) | 7 |
-| [String](Topics/string/) | 2 |
+| [String](Topics/string/) | 3 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 11 |
+| [Two Pointers](Topics/two-pointers/) | 12 |
 <!---LeetHub Summary End-->
