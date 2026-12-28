@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-22T20:17:09.311Z",
+  "updatedAt": "2026-12-28T20:47:17.998Z",
   "problems": [
     {
       "frontendId": "11",
@@ -184,6 +184,26 @@
           "path": "Leetcode/0283-move-zeroes/0283-move-zeroes.cpp",
           "sha": "a55b0decc18fb553985fb7c22bf36bde28186e5b",
           "lastSyncedAt": "2026-12-19T20:08:29.625Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "443",
+      "title": "String Compression",
+      "slug": "string-compression",
+      "problemName": "0443-string-compression",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/string-compression/",
+      "folderPath": "Leetcode/0443-string-compression/",
+      "readmePath": "Leetcode/0443-string-compression/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0443-string-compression.cpp",
+          "path": "Leetcode/0443-string-compression/0443-string-compression.cpp",
+          "sha": "becd183bca6207f485fd1bde65f8518023cb154a",
+          "lastSyncedAt": "2026-12-28T20:47:17.998Z"
         }
       ]
     },
