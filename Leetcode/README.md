@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 43 | 23 | 19 | 1 |
+| 44 | 24 | 19 | 1 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 1 |
 | 2026-12-26 | 1 |
-| 2026-12-29 | 2 |
+| 2026-12-29 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 79% |
+| Array | 34 | 77% |
+| Two Pointers | 14 | 32% |
 | Binary Search | 13 | 30% |
-| Two Pointers | 13 | 30% |
-| Math | 9 | 21% |
-| Hash Table | 8 | 19% |
+| Math | 9 | 20% |
+| Hash Table | 8 | 18% |
 | Sorting | 7 | 16% |
 | Matrix | 6 | 14% |
+| String | 5 | 11% |
 | Simulation | 4 | 9% |
-| String | 4 | 9% |
 | Counting | 3 | 7% |
 
 ## Topics
@@ -65,8 +65,8 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sorting](Topics/sorting/) | 7 |
-| [String](Topics/string/) | 4 |
+| [String](Topics/string/) | 5 |
 | [Ternary Search](Topics/ternary-search/) | 1 |
 | [Timsort](Topics/timsort/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 13 |
+| [Two Pointers](Topics/two-pointers/) | 14 |
 <!---LeetHub Summary End-->
