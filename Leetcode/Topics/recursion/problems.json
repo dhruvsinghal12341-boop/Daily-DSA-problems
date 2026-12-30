@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "recursion",
+    "name": "Recursion",
+    "tagId": "31"
+  },
+  "updatedAt": "2026-12-30T22:11:26.625Z",
+  "problems": [
+    {
+      "frontendId": "50",
+      "title": "Pow(x, n)",
+      "slug": "powx-n",
+      "problemName": "0050-powx-n",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/powx-n/",
+      "folderPath": "Leetcode/0050-powx-n/",
+      "readmePath": "Leetcode/0050-powx-n/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0050-powx-n.cpp",
+          "path": "Leetcode/0050-powx-n/0050-powx-n.cpp",
+          "sha": "1d7b447d8c184086eadbe3b20ccd11244399f043",
+          "lastSyncedAt": "2026-12-30T22:11:26.625Z"
+        }
+      ]
+    }
+  ]
+}
