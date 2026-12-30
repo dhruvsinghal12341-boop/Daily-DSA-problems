@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 44 | 24 | 19 | 1 |
+| 45 | 24 | 20 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 16 |
+| 1 days | 10 days | 17 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-25 | 2 |
 | 2026-11-13 | 4 |
 | 2026-12-14 | 4 |
 | 2026-12-15 | 1 |
@@ -29,18 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-23 | 1 |
 | 2026-12-26 | 1 |
 | 2026-12-29 | 3 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 77% |
-| Two Pointers | 14 | 32% |
-| Binary Search | 13 | 30% |
-| Math | 9 | 20% |
+| Array | 34 | 76% |
+| Two Pointers | 14 | 31% |
+| Binary Search | 13 | 29% |
+| Math | 10 | 22% |
 | Hash Table | 8 | 18% |
 | Sorting | 7 | 16% |
-| Matrix | 6 | 14% |
+| Matrix | 6 | 13% |
 | String | 5 | 11% |
 | Simulation | 4 | 9% |
 | Counting | 3 | 7% |
@@ -58,11 +58,12 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 8 |
-| [Math](Topics/math/) | 9 |
+| [Math](Topics/math/) | 10 |
 | [Matrix](Topics/matrix/) | 6 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Recursion](Topics/recursion/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sorting](Topics/sorting/) | 7 |
 | [String](Topics/string/) | 5 |
