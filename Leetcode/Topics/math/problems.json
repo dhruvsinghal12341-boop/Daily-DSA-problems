@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-30T22:11:26.625Z",
+  "updatedAt": "2026-12-31T19:22:26.619Z",
   "problems": [
     {
       "frontendId": "9",
@@ -204,6 +204,26 @@
           "path": "Leetcode/1323-maximum-69-number/1323-maximum-69-number.cpp",
           "sha": "d89e46e72d3c15120c7d5d95677907291f833018",
           "lastSyncedAt": "2026-12-20T20:48:23.858Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1979",
+      "title": "Find Greatest Common Divisor of Array",
+      "slug": "find-greatest-common-divisor-of-array",
+      "problemName": "1979-find-greatest-common-divisor-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-greatest-common-divisor-of-array/",
+      "folderPath": "Leetcode/1979-find-greatest-common-divisor-of-array/",
+      "readmePath": "Leetcode/1979-find-greatest-common-divisor-of-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "1979-find-greatest-common-divisor-of-array.cpp",
+          "path": "Leetcode/1979-find-greatest-common-divisor-of-array/1979-find-greatest-common-divisor-of-array.cpp",
+          "sha": "c793657364e597920b0fe71552b0cb2ee2937fb7",
+          "lastSyncedAt": "2026-12-31T19:22:26.619Z"
         }
       ]
     }
