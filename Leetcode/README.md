@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 45 | 24 | 20 | 1 |
+| 46 | 25 | 20 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 10 days | 17 |
+| 2 days | 10 days | 18 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-13 | 4 |
 | 2026-12-14 | 4 |
 | 2026-12-15 | 1 |
 | 2026-12-16 | 4 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-26 | 1 |
 | 2026-12-29 | 3 |
 | 2026-12-31 | 1 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 34 | 76% |
-| Two Pointers | 14 | 31% |
-| Binary Search | 13 | 29% |
-| Math | 10 | 22% |
-| Hash Table | 8 | 18% |
-| Sorting | 7 | 16% |
+| Array | 34 | 74% |
+| Two Pointers | 14 | 30% |
+| Binary Search | 13 | 28% |
+| Math | 11 | 24% |
+| Hash Table | 8 | 17% |
+| Sorting | 7 | 15% |
 | Matrix | 6 | 13% |
 | String | 5 | 11% |
 | Simulation | 4 | 9% |
@@ -49,21 +49,24 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 34 |
+| [Array](Topics/array/) | 35 |
 | [Binary Search](Topics/binary-search/) | 13 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 2 |
 | [Counting](Topics/counting/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 3 |
+| [Euclidean Algorithm](Topics/euclidean-algorithm/) | 1 |
+| [Greatest Common Divisor](Topics/greatest-common-divisor/) | 1 |
 | [Greedy](Topics/greedy/) | 3 |
 | [Hash Table](Topics/hash-table/) | 8 |
-| [Math](Topics/math/) | 10 |
+| [Math](Topics/math/) | 12 |
 | [Matrix](Topics/matrix/) | 6 |
-| [Memoization](Topics/memoization/) | 1 |
+| [Memoization](Topics/memoization/) | 2 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
+| [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
-| [Recursion](Topics/recursion/) | 1 |
+| [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 4 |
 | [Sorting](Topics/sorting/) | 7 |
 | [String](Topics/string/) | 5 |
